@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  AI 应用探索者 | 前端产品构建者 | Prompt-driven creator<br/>
+  AI 应用探索者 | 产品构建者 | Prompt-driven creator<br/>
   Shanghai, China<br/>
   从前，改变世界需要一支军队。如今，只需一个好的 idea 和一段足够优质的 prompt 便可实现。
 </p>
@@ -165,7 +165,7 @@
 
 ## Quote
 
-> *Good ideas deserve to be shipped.*
+> *"没有一种觉醒是不带着痛苦的。"* -- 荣格
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="footer"/>
